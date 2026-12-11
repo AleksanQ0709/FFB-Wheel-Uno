@@ -1,0 +1,6 @@
+{
+  "game_gain_pct": 50,
+  "center_spring_pct": 25,
+  "damping_pct": 25,
+  "preview_limit_pct": 100
+}
