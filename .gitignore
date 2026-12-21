@@ -1,0 +1,22 @@
+# --- build artifacts (release assets are uploaded to GitHub Releases, not committed)
+dist/
+build/
+release/
+
+# --- engine
+engine/bin/
+engine/obj/
+
+# --- launcher
+launcher/__pycache__/
+launcher/logs/
+*.pyc
+
+# --- runtime files next to the exe
+logs/
+wheel_settings.json
+wheel_settings.json.tmp
+
+# --- OS
+.DS_Store
+Thumbs.db
